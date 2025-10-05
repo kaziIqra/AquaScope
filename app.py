@@ -35,6 +35,11 @@ st.set_page_config(page_title="🐟 Fish Freshness Detector", page_icon="🐟", 
 st.title("🐟 Fish Freshness Detection App")
 st.markdown("Upload a fish image and the model will determine if it's **FRESH** or **SPOILED**.")
 
+# Debug information
+# st.write("✅ App is loading...")
+# st.write(f"✅ Model file exists: {os.path.exists(MODEL_PATH)}")
+# st.write(f"✅ Model loaded: {model is not None}")
+
 # File uploader
 uploaded_file = st.file_uploader("Choose a fish image...", type=["jpg", "jpeg", "png"])
 
